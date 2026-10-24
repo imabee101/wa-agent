@@ -1,0 +1,25 @@
+# Build output
+/target/
+
+# wa-agent state: session material is equivalent to account access.
+# It must NEVER be committed, whatever directory it lives in.
+session.db
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+inbox.jsonl
+cursor.json
+qr.png
+**/qr*.png
+
+# Local overrides / secrets
+.env
+*.pem
+*.key
+
+# Editor and OS noise
+.DS_Store
+*.swp
+.idea/
+.vscode/
