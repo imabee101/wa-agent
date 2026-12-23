@@ -2,6 +2,7 @@
 name = "wa-agent"
 version = "0.1.0"
 edition = "2021"
+rust-version = "1.100"
 description = "Agent-tailored WhatsApp CLI and MCP server: poll-based, presence-safe, never online by default"
 license = "MIT"
 readme = "README.md"
